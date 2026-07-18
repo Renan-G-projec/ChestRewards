@@ -16,9 +16,8 @@
     let onTimeout: boolean = false;
 
     function triggerClick(): void {
-        clicked.value = true;
-
         if (!onTimeout) {
+            clicked.value = true;
             onTimeout = true;
             setTimeout(() => {
                 clicked.value = false;
@@ -45,21 +44,13 @@
         position: relative;
         display: inline-block;
         overflow: visible;
-
-        width: 100%;
-        height: fit-content;
-    }
-    
-    img {
-        transform: scale(0.5);
-        transform-origin: top left;
     }
 
     .button {
         position: absolute;
         left: 0;
         width: 100%;
-        height: 50%;
+        height: 100%;
         
         background-color: transparent;
         border: none;
@@ -71,6 +62,8 @@
     .frame {
         position: relative;
         top: 0;
+        width: 100%;
+        height: auto;
 
         filter: drop-shadow(1.25px 6px 0px #000000);
         transition: filter ease 0.1s, top ease 0.2s; 

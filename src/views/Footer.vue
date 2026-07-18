@@ -8,7 +8,7 @@
 <template>
     <div class="footer">
         <div class="bg">
-            <Button :image="ReturnButton" alt="Return" class="return-btn"/>
+            <Button :image="ReturnButton" alt="Return" class="return-btn" style="width: 69px;"/>
         </div>
     </div>
 </template>
