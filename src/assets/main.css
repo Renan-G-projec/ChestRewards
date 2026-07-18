@@ -40,4 +40,6 @@ body {
 
     background-color: var(--bg-purple-color);
     pointer-events: none;
+
+    z-index: -1;
 }
