@@ -46,7 +46,7 @@
         display: inline-block;
         overflow: visible;
 
-        transform: scale(0.4);
+        transform: scale(0.5);
         transform-origin: top left;
     }
     
@@ -87,7 +87,8 @@
     }
 
     .text.UI {
-        -webkit-text-stroke: 2.25px black;
+        font-size: 40px;
+        -webkit-text-stroke: 7.5px black;
         paint-order: stroke fill;
         filter: drop-shadow(2.5px 2.5px 0px black);
     }
