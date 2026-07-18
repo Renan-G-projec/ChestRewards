@@ -13,12 +13,18 @@
     const clicked = ref<boolean>(false);
     const delay = 400;
 
+    let onTimeout: boolean = false;
+
     function triggerClick(): void {
         clicked.value = true;
 
-        setTimeout(() => {
-            clicked.value = false;
-        }, delay)
+        if (!onTimeout) {
+            onTimeout = true;
+            setTimeout(() => {
+                clicked.value = false;
+                onTimeout = false
+            }, delay);
+        }
 
         // Emit some events...
     }
@@ -27,8 +33,8 @@
 <template>
     <div class="button-container" @click="triggerClick">
         <button class="button">
-            <img class="icon" v-if="icon" :src="icon">
-            <p class="lilita-font" v-if="text">{{ text }}</p>
+            <img class="icon UI" v-if="icon" :src="icon">
+            <p class="lilita-font text UI" :class="{clicked}" v-if="text">{{ text }}</p>
         </button>
         <img :src="image" :alt="alt" class="frame" :class="{clicked}">
     </div>
@@ -36,29 +42,53 @@
 
 <style scoped>
     .button-container {
-        position: absolute;
+        position: relative;
+        display: inline-block;
+        overflow: visible;
 
-        overflow: hidden;
-        cursor: pointer;
+        transform: scale(0.4);
+        transform-origin: top left;
     }
-
+    
     .button {
         position: absolute;
+        left: 0;
         width: 100%;
         height: 100%;
-
+        
         background-color: transparent;
         border: none;
+        
+        z-index: 2;
+        cursor: pointer;
     }
 
     .frame {
         position: relative;
         top: 0;
 
+        filter: drop-shadow(1.25px 6px 0px #000000);
+        transition: filter ease 0.1s, top ease 0.2s; 
+    }
+
+    .UI {
+        position: relative;
+        top: 0;
         transition: top ease 0.2s;
     }
 
+    .frame.clicked,
+    .UI.clicked {
+        top: 6px;
+    }
+
     .frame.clicked {
-        top: 10px;
+        filter: drop-shadow(0px 0px 0px black);
+    }
+
+    .text.UI {
+        -webkit-text-stroke: 2.25px black;
+        paint-order: stroke fill;
+        filter: drop-shadow(2.5px 2.5px 0px black);
     }
 </style>

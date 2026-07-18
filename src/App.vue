@@ -12,5 +12,5 @@
     <Navbar/>
     <!--<MainFrame>-->
     <!--<Footer>-->
-    <Button image="/src/assets/icons/open-button.png" alt="back"/>
+    <Button image="/src/assets/icons/open-button.png" alt="back" text="ABRIR"/>
 </template>
