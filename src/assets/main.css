@@ -27,6 +27,7 @@ body {
     height: 100%;
 
     overflow: hidden;
+    z-index: 1;
 }
 
 #app::after {
@@ -41,5 +42,5 @@ body {
     background-color: var(--bg-purple-color);
     pointer-events: none;
 
-    z-index: -1;
+    z-index: 1;
 }

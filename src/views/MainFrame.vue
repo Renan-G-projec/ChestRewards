@@ -16,6 +16,7 @@
 
 <style scoped>
     .main-frame {
+        position: relative;
         display: flex;
 
         height: 100%;
@@ -23,6 +24,8 @@
 
         justify-content: center;
         align-items: center;
+
+        z-index: 2;
     }
 
     .container {

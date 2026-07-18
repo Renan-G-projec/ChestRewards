@@ -25,7 +25,9 @@
 
         display: flex;
         align-items: center;
+        z-index: 2;
     }
+    
     p {
         position: relative;
         margin: 0;
