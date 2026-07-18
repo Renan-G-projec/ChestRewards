@@ -46,15 +46,20 @@
         display: inline-block;
         overflow: visible;
 
+        width: 100%;
+        height: fit-content;
+    }
+    
+    img {
         transform: scale(0.5);
         transform-origin: top left;
     }
-    
+
     .button {
         position: absolute;
         left: 0;
         width: 100%;
-        height: 100%;
+        height: 50%;
         
         background-color: transparent;
         border: none;
@@ -87,9 +92,15 @@
     }
 
     .text.UI {
-        font-size: 40px;
-        -webkit-text-stroke: 7.5px black;
+        font-size: 20px;
+        -webkit-text-stroke: 5px black;
         paint-order: stroke fill;
         filter: drop-shadow(2.5px 2.5px 0px black);
+
+        width: 100%;
+        margin: 0;
+
+        text-align: center;
+        vertical-align: center;
     }
 </style>

@@ -1,0 +1,39 @@
+<!-- Ad Maiorem Dei Gloriam! -->
+
+<script setup lang="ts">
+    import Button from '@/components/Button.vue';
+    import Chest from "@/assets/icons/closed-chest.svg";
+</script>
+
+<template>
+    <div class="main-frame">
+        <div class="container">
+            <img :src="Chest" alt="Baú">
+            <Button image="/src/assets/icons/open-button.png" alt="back" text="ABRIR"/>
+        </div>
+    </div>
+</template>
+
+<style scoped>
+    .main-frame {
+        display: flex;
+
+        height: 100%;
+        width: 100%;
+
+        justify-content: center;
+        align-items: center;
+    }
+
+    .container {
+        display: flex;
+        flex-direction: column;
+
+        width: 213px;
+    }
+
+    img {
+        height: 213px;
+        width: 213px;
+    }
+</style>

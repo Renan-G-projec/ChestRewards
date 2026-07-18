@@ -3,7 +3,7 @@
 
     // Views
     import Navbar from './views/Navbar.vue';
-    import Button from './components/Button.vue';
+    import MainFrame from './views/MainFrame.vue';
     import Footer from './views/Footer.vue';
 
     const isModalOpen = ref<boolean>(false);
@@ -11,7 +11,6 @@
 
 <template>
     <Navbar/>
-    <!--<MainFrame>-->
+    <MainFrame/>
     <Footer/>
-    <Button image="/src/assets/icons/open-button.png" alt="back" text="ABRIR"/>
 </template>
