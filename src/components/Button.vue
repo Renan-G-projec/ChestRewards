@@ -33,7 +33,7 @@
 <template>
     <div class="button-container" @click="triggerClick">
         <button class="button">
-            <img class="icon UI" v-if="icon" :src="icon">
+            <img class="icon UI" v-if="icon" :class="{clicked}" :src="icon">
             <p class="lilita-font text UI" :class="{clicked}" v-if="text">{{ text }}</p>
         </button>
         <img :src="image" :alt="alt" class="frame" :class="{clicked}">
