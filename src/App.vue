@@ -7,10 +7,19 @@
     import Footer from './views/Footer.vue';
 
     const isModalOpen = ref<boolean>(false);
+
+    function openModal(): void {
+        isModalOpen.value = true;
+    }
+
+    function closeModal(): void {
+        isModalOpen.value = false;
+    }
 </script>
 
 <template>
+    <!--<Modal v-if="isModalOpen" @close="closeModal">-->
     <Navbar/>
-    <MainFrame/>
+    <MainFrame @open-modal="openModal"/>
     <Footer/>
 </template>
