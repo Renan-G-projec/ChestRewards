@@ -3,11 +3,15 @@
 <script setup lang="ts">
     import { ref } from 'vue';
 
-    defineProps<{
+    const props = defineProps<{
         image: string;
         alt: string;
         icon?: string;
         text?: string;
+    }>();
+
+    const emit = defineEmits<{
+        (e: 'clicked'): void;
     }>();
 
     const clicked = ref<boolean>(false);
@@ -21,11 +25,15 @@
             onTimeout = true;
             setTimeout(() => {
                 clicked.value = false;
-                onTimeout = false
+                onTimeout = false;
+
+                emitClick();
             }, delay);
         }
+    }
 
-        // Emit some events...
+    function emitClick(): void {
+        emit("clicked");
     }
 </script>
 
