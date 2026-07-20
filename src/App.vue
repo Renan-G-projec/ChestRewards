@@ -5,6 +5,7 @@
     import Navbar from './views/Navbar.vue';
     import MainFrame from './views/MainFrame.vue';
     import Footer from './views/Footer.vue';
+    import RewardCard from './components/RewardCard.vue';
 
     const isModalOpen = ref<boolean>(false);
 
