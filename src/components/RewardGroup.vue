@@ -15,8 +15,7 @@
 
 <style scoped>
     .reward-group {
-        position: absolute;
-        top: 0px;
+        position: relative;
 
         display: grid;
         grid-template-columns: repeat(4, 1fr);
