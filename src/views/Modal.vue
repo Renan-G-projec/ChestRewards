@@ -22,16 +22,18 @@
 
 <template>
     <div class="modal-bg">
-        <div class="modal">
-            <div class="frame">
-                <img :src="openChest" alt="Bau aberto" class="chest">
-                <img :src="light" class="light spin">
-                <img :src="received" alt="Label" class="label">
+        <Transition name="pop-modal" appear>
+            <div class="modal">
+                <div class="frame">
+                    <img :src="openChest" alt="Bau aberto" class="chest">
+                    <img :src="light" class="light spin">
+                    <img :src="received" alt="Label" class="label">
+                </div>
+                <RewardGroup :cards="cards" class="rewards"/>
+                <Button image="/src/assets/icons/open-button.png" alt="Resgatar" text="RESGATAR" class="claim-reward-btn" @clicked="emitCloseEvent"/>
             </div>
-            <RewardGroup :cards="cards" class="rewards"/>
-            <Button image="/src/assets/icons/open-button.png" alt="Resgatar" text="RESGATAR" class="claim-reward-btn" @clicked="emitCloseEvent"/>
+        </Transition>
         </div>
-    </div>
 </template>
 
 <style scoped>
@@ -115,5 +117,19 @@
         to {
             transform: translate(-50%, 0%) rotate(360deg);
         }
+    }
+
+    .pop-modal-enter-active {
+        transition: all 0.3s ease-out;
+    }
+
+    .pop-modal-leave-active {
+        transition: all 0.2s ease-in;
+    }
+
+    .pop-modal-enter-from,
+    .pop-modal-leave-to {
+        opacity: 0;
+        transform: scale(0.9);
     }
 </style>
