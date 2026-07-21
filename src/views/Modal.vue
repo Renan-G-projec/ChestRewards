@@ -5,12 +5,31 @@
     import RewardGroup from '@/components/RewardGroup.vue';
 
     import cards from '@/assets/ts/rewardBuffer';
+
+    /* Images */
+    import received from "@/assets/icons/received.png";
+    import openChest from "@/assets/icons/opened-chest.svg";
+    import light from "@/assets/icons/chest-light.svg";
+
+    const emit = defineEmits<{
+        (e: 'close'): void;
+    }>();
+
+    function emitCloseEvent() {
+        emit("close");
+    }
 </script>
 
 <template>
     <div class="modal-bg">
         <div class="modal">
-            <RewardGroup :cards="cards"/>
+            <div class="frame">
+                <img :src="openChest" alt="Bau aberto" class="chest">
+                <img :src="light" class="light">
+                <img :src="received" alt="Label" class="label">
+            </div>
+            <RewardGroup :cards="cards" class="rewards"/>
+            <Button image="/src/assets/icons/open-button.png" alt="Resgatar" text="RESGATAR" class="claim-reward-btn" @clicked="emitCloseEvent"/>
         </div>
     </div>
 </template>
@@ -27,5 +46,61 @@
         align-items: center;
 
         z-index: 4;
+    }
+
+    .modal {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        width: 402px;
+        height: 514px;
+
+        background-image: url(/src/assets/backgrounds/modal-bg.png);
+        background-size: 354px 442px;
+        background-position: center bottom;
+        background-repeat: no-repeat;
+    }
+
+    .frame {
+        position: relative;
+        width: 344px;
+        height: fit-content;
+
+        width: 100%;
+    }
+
+    .frame img {
+        position: absolute;
+        left: 50%;
+        transform: translate(-50%, 0%);
+    }
+
+    .frame .chest {
+        top: 20px;
+
+        width: 154px;
+        height: 154px;
+
+        z-index: 5;
+    }
+
+    .frame .label {
+        top: 142.12px;
+
+        width: 262.01px;
+        height: 64.72px;
+        z-index: 6;
+    }
+
+    .rewards {
+        top: 237px;
+    }
+
+    .claim-reward-btn {
+        position: absolute;
+        width: 214px;
+        top: 421px;
     }
 </style>
