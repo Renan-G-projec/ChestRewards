@@ -17,11 +17,10 @@
 
 <style scoped>
     .card {
-        position: absolute;
+        position: relative;
         display: flex;
         justify-content: center;
 
-        top: 10px;
         border-radius: 11.2px;
         border: 2.1px solid #F6F6F6;
 
@@ -77,5 +76,8 @@
         width: 58px;
         height: auto;
         z-index: 2;
+
+        object-fit: contain;
+        flex-shrink: 0;
     }
 </style>
