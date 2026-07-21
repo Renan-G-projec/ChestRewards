@@ -2,16 +2,7 @@
 
 <script setup lang="ts">
     import RewardCard from './RewardCard.vue';
-
-    type Color = "blue" | "purple" | "green" | "shine";
-    type RewardType = "coins" | "gems" | "fire tokens" | "shine tokens";
-
-    interface Card {
-        icon: string;
-        color: Color;
-        alt: RewardType;
-        quantity: number;
-    };
+    import type { Card } from '@/assets/ts/rewardBuffer.ts';
 
     const props = defineProps<{ cards: Card[] }>();
 </script>

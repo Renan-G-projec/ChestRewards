@@ -5,7 +5,7 @@
     import Navbar from './views/Navbar.vue';
     import MainFrame from './views/MainFrame.vue';
     import Footer from './views/Footer.vue';
-    import RewardCard from './components/RewardCard.vue';
+    import Modal from './views/Modal.vue';
 
     const isModalOpen = ref<boolean>(false);
 
@@ -19,7 +19,7 @@
 </script>
 
 <template>
-    <!--<Modal v-if="isModalOpen" @close="closeModal">-->
+    <Modal v-if="isModalOpen" @close="closeModal"/>
     <Navbar/>
     <MainFrame @open-modal="openModal"/>
     <Footer/>
