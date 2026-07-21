@@ -17,5 +17,23 @@ export default ref<Array<Card>>([
         color: 'blue',
         alt: "coins",
         quantity: 100
-    }
+    },
+    {
+        icon: '/src/assets/icons/gems.png',
+        color: 'purple',
+        alt: "gems",
+        quantity: 10
+    },
+    {
+        icon: '/src/assets/icons/tokens.png',
+        color: 'green',
+        alt: "fire tokens",
+        quantity: 40
+    },
+    {
+        icon: '/src/assets/icons/shine-token.png',
+        color: 'shine',
+        alt: "coins",
+        quantity: 1
+    },
 ]);
