@@ -25,7 +25,7 @@
         <div class="modal">
             <div class="frame">
                 <img :src="openChest" alt="Bau aberto" class="chest">
-                <img :src="light" class="light">
+                <img :src="light" class="light spin">
                 <img :src="received" alt="Label" class="label">
             </div>
             <RewardGroup :cards="cards" class="rewards"/>
@@ -102,5 +102,18 @@
         position: absolute;
         width: 214px;
         top: 421px;
+    }
+
+    .spin {
+        animation: spin-rotate 12s linear infinite;
+    }
+
+    @keyframes spin-rotate {
+        from {
+            transform: translate(-50%, 0%) rotate(0deg);
+        }
+        to {
+            transform: translate(-50%, 0%) rotate(360deg);
+        }
     }
 </style>
