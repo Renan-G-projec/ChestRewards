@@ -2,6 +2,8 @@
 
 <script setup lang="ts">
     import Button from '@/components/Button.vue';
+
+    import ButtonImg from "@/assets/icons/open-button.png";
     import Chest from "@/assets/icons/closed-chest.svg";
 
     const emit = defineEmits<{
@@ -17,7 +19,7 @@
     <div class="main-frame">
         <div class="container">
             <img :src="Chest" alt="Baú">
-            <Button image="/src/assets/icons/open-button.png" alt="back" text="ABRIR" @clicked="openModal"/>
+            <Button :image="ButtonImg" alt="back" text="ABRIR" @clicked="openModal"/>
         </div>
     </div>
 </template>

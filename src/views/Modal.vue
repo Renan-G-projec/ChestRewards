@@ -7,6 +7,7 @@
     import cards from '@/assets/ts/rewardBuffer';
 
     /* Images */
+    import ButtonImg from "@/assets/icons/open-button.png";
     import received from "@/assets/icons/received.png";
     import openChest from "@/assets/icons/opened-chest.svg";
     import light from "@/assets/icons/chest-light.svg";
@@ -30,7 +31,7 @@
                     <img :src="received" alt="Label" class="label">
                 </div>
                 <RewardGroup :cards="cards" class="rewards"/>
-                <Button image="/src/assets/icons/open-button.png" alt="Resgatar" text="RESGATAR" class="claim-reward-btn" @clicked="emitCloseEvent"/>
+                <Button :image="ButtonImg" alt="Resgatar" text="RESGATAR" class="claim-reward-btn" @clicked="emitCloseEvent"/>
             </div>
         </Transition>
         </div>
