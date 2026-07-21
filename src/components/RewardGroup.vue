@@ -9,7 +9,7 @@
 
 <template>
     <div class="reward-group">
-        <RewardCard v-for="card in cards" :icon="card.icon" :class="`${card.color}-bg`" :alt="card.alt" :quantity="card.quantity"/>
+        <RewardCard v-for="card in cards" :icon="card.icon" :class="`${card.color}-bg`" :alt="card.alt" :quantity="card.quantity" :delay="card.delay"/>
     </div>
 </template>
 

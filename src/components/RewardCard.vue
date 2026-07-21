@@ -5,11 +5,12 @@
         icon: string;
         alt: string;
         quantity: number;
+        delay: number;
     }>();
 </script>
 
 <template>
-    <div class="card">
+    <div class="card appear" :style="`animation-delay: ${delay}ms`">
         <img :src="icon" :alt="alt" class="icon">
         <p class="lilita-font label">x{{ quantity }}</p>
     </div>

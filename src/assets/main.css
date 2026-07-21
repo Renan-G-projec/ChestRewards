@@ -44,3 +44,19 @@ body {
 
     z-index: 1;
 }
+
+#app .appear {
+    opacity: 0%;
+    animation: appear 1s ease-in-out forwards;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0%;
+        transform: translateY(50%);
+    }
+    to {
+        opacity: 100%;
+        transform: translateY(0%);
+    }
+}
