@@ -1,42 +1,36 @@
-# .
+# RewardsChest
 
-This template should help get you started developing with Vue 3 in Vite.
+Este aplicativo faz parte do processo seletivo da ![Gamefik](https://gamefik.com/). O objetivo era desenvolver a Interface Gráfica apresentada ao usuario que completou a missão.
 
-## Recommended IDE Setup
+![Screenshot](./readmeAssets/screenshot.png)
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## Features
+- Animações
+- Transições suaves
+- Imagens vetoriais para melhor escalar em dispositivos com outras resoluções
+- Responsividade mobile
 
-## Recommended Browser Setup
+## Tecnologias
+- Vue.js
+- Typescript
+- CSS
+- HTML
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+## Decisões arquiteturais
+- Codigo desacoplado. O fluxo de dados dos componentes ocorre via props e nas **views** por estado global.
+- Composable. Pinia não foi escolhido por dar um certo overhead ao escopo do projeto. Uma instância reativa global foi exportada no entanto.
 
-## Type Support for `.vue` Imports in TS
-
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
+## Rodar o projeto localmente
+1. Clone o repositório com:
+```bash
+git clone https://github.com/Renan-G-projec/ChestRewards.git
+cd ChestRewards
+```
+2. Instale as dependencias:
+```bash
 npm install
 ```
-
-### Compile and Hot-Reload for Development
-
-```sh
+3. Rode localmente:
+```bash
 npm run dev
-```
-
-### Type-Check, Compile and Minify for Production
-
-```sh
-npm run build
 ```
