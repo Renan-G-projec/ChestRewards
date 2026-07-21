@@ -28,6 +28,8 @@
         z-index: 4;
         width: 70px;
         height: 77px;
+
+        overflow: hidden;
     }
 
     /* The light around the reward */
@@ -39,7 +41,9 @@
         height: 120%;
         
         background-image: url(/src/assets/icons/chest-light.svg);
-        background-size: contain;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
     }
 
     /* Clip effect */
